@@ -1,0 +1,141 @@
+/* GENEL VE KONTEYNER İYİLEŞTİRMELERİ */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6; /* Yumuşak arka plan */
+    display: flex;
+    justify-content: center; /* Yatayda ortala */
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 50px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px; /* Sabit genişlik */
+    background-color: #ffffff;
+    border-radius: 10px; /* Yuvarlak köşeler */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Hafif gölge */
+    overflow: hidden;
+}
+
+/* HEADER İYİLEŞTİRMELERİ */
+.header {
+    background-color: #f78501;
+    background-image: linear-gradient(135deg, #f78501 0%, #ffbb00 100%); /* Hafif gradient */
+    padding: 30px 40px;
+    color: white;
+    text-align: center;
+    border-top-left-radius: 10px; /* Header'a yuvarlak köşeler */
+    border-top-right-radius: 10px;
+}
+
+img {
+    background-color: white;
+}
+
+.header:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* INPUT İYİLEŞTİRMELERİ */
+input {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    width: 75%;
+    padding: 10px;
+    float: left;
+    font-size: 16px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1); /* Hafif iç gölge */
+    border: 1px solid #ddd;
+}
+
+/* BUTON İYİLEŞTİRMELERİ */
+.button {
+    padding: 10px;
+    width: 25%;
+    background: #d9d9d9;
+    color: #555;
+    float: left;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 0;
+}
+
+.button:hover {
+    background-color: #ffbb00; /* Header rengine uygun hover */
+    color: #fff;
+}
+
+/* LİSTE (UL/LI) İYİLEŞTİRMELERİ */
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    cursor: pointer;
+    position: relative;
+    padding: 12px 8px 12px 50px; /* Checked simgesi için daha fazla boşluk */
+    background: #eee;
+    font-size: 18px;
+    transition: 0.3s ease-in-out; /* Akıcı geçiş */
+    list-style-type: none;
+    border-bottom: 1px solid #eee; /* Ayırıcı çizgi */
+
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+ul li:nth-child(odd) {
+    background: #f9f9f9;
+}
+
+ul li:hover {
+    background: #ddd;
+}
+
+/* TAMAMLANDI (CHECKED) İYİLEŞTİRMELERİ */
+ul li.checked {
+    background: #276678;
+    color: #f4f4f4; /* Beyaza yakın gri */
+    text-decoration: line-through;
+    opacity: 0.8; /* Hafif saydamlık */
+}
+
+ul li.checked::before {
+    content: "";
+    position: absolute;
+    border-color: #fff;
+    border-style: solid;
+    border-width: 0 2px 2px 0;
+    top: 10px;
+    left: 16px;
+    transform: rotate(45deg);
+    height: 15px;
+    width: 7px;
+}
+
+/* SİL BUTONU İYİLEŞTİRMELERİ */
+.close {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 12px 16px 12px 16px;
+}
+
+.close:hover {
+    background-color: #f78501; /* Ana header rengi */
+    color: white;
+}
